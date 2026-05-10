@@ -2,7 +2,7 @@
 
 **AI-Powered Facial Movement Analysis & Rehabilitation Guide**
 
-*Note: This app was built for my own use.*
+*Note: This app was built from my own personal experience as I was diagnosed with Bells Palsy.*
 
 ## Overview
 
